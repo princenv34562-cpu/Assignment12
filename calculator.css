@@ -1,0 +1,52 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    font-size: larger;
+}
+
+form{
+    background-color: rgb(173, 60, 60);
+    height: 50vh;
+    width: 50vw;
+    padding-left: 16vw;
+    padding-top: 15vh;
+    border: 4px black solid;
+    border-radius: 4vh;
+}
+
+input{
+    cursor: pointer;
+}
+
+#num1{
+    margin-left: 2vw;
+}
+#num2{
+    margin-left: 2vw;
+}
+
+.A{
+    height: 3vh;
+    width: 4.2vw;
+    border: #fff 1px solid;
+    border-radius: 1.5vh;
+}
+
+.A:hover{
+    color: #fff;
+    background-color: rgb(99, 193, 231);
+}
+
+#Answer{
+    padding-top: 4vh;
+}
